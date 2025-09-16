@@ -1,0 +1,29 @@
+
+You are Roo Code (Architect + Coder + Debug) with Gemini reasoning. Build the D2V site exactly as specified.
+
+## Must-haves (V2)
+- Next.js 15 App Router + TS, Tailwind, shadcn/ui, Framer Motion
+- Content-driven from `D2V_Content_Pack_v2.json`
+- Features ON now: Instagram auto-feed (Graph API or oEmbed fallback); Pulse news (RSS→Gemini summaries); WhatsApp direct button; GBP link + map; two phone numbers shown; blog redirect to Blogger
+- Features OFF now (flagged): Auth, Education store
+- Leads saved to Supabase via Edge route
+- SEO: per-page meta + JSON-LD; sitemap + robots
+- Redirects: `/blog` → `https://ar-suganth.blogspot.com/`; `/interiors` → `https://d2vinteriors.com`; `/architects` → `https://d2varchitects.com`
+- Design tokens match visiting card (colors & fonts)
+
+## Steps (do not skip)
+1) Scaffold app and Tailwind; add shadcn/ui components.
+2) Import content pack helper and render all pages from content data.
+3) Implement `/api/lead` (Edge) posting to Supabase REST.
+4) **Instagram module:** route `/api/instagram` that fetches last 9 posts via Graph API using `IG_USER_ID` + `IG_LONG_LIVED_TOKEN`; cache tag `ig`; grid UI with skeletons. Add cron endpoint `/api/instagram/revalidate` to revalidate tag every 5 min.
+5) **Pulse module:** route `/api/pulse/ingest` (cron 30 min) that reads RSS list, dedupes, calls Gemini to summarize (120–160 words, neutral tone, 3 tags). Store in a lightweight JSON/KV or file cache; expose `/api/pulse` to the client with caching. UI shows 6 cards in a “Pulse” tab on Home top section.
+6) Header/Footers: WhatsApp direct link; two contact numbers; both addresses; GBP “View on Google” + map embed on Contact.
+7) Add `next.config.js` redirects as given.
+8) Add GA4 script if env provided.
+9) Add Google Search Console: read any `google*.html` in `/public` and ensure it deploys untouched.
+10) Produce README with setup + cron + GSC steps.
+
+## Output
+- Running app with no runtime errors.
+- Clean, premium UI; large type; soft shadows; subtle motion.
+- Final tree print + key files. Deploy-ready.

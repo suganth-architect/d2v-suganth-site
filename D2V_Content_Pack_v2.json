@@ -1,0 +1,438 @@
+{
+  "brand": {
+    "name": "D2V Architectural Consultancy & Interiors LLP",
+    "short": "D2V",
+    "tagline": "Functional elegance, built on detail.",
+    "primary_domain": "https://www.d2varchitects.com",
+    "secondary_domain": "https://d2vinteriors.com",
+    "email": "hello@d2varchitects.com",
+    "phone_primary": "+91 7200966816",
+    "phone_secondary": "+91 8122811427",
+    "whatsapp_link": "https://api.whatsapp.com/send/?phone=917200966816",
+    "coa_number": "CA/2022/145660",
+    "office": {
+      "studio": {
+        "label": "D2V — ECR Studio",
+        "address": "No. 97, ECR Main Road, Panaiyur, Chennai — 600 119",
+        "geo": {
+          "lat": 12.8798,
+          "lng": 80.2476
+        }
+      },
+      "registered": {
+        "label": "Registered Office",
+        "address": "No.357, Adhi Parasakthi Nagar, Pondur, Kancheepuram — 602105"
+      },
+      "gbp_link": "https://share.google/bgBaLEZOC2HYxPQru"
+    },
+    "social": {
+      "instagram": "https://www.instagram.com/d2varchitects",
+      "linkedin": "https://www.linkedin.com/company/d2v-architects"
+    },
+    "design_tokens": {
+      "colors": {
+        "brown": "#A97155",
+        "brownDeep": "#7D563F",
+        "cream": "#F3EADF",
+        "sand": "#EFE3D7",
+        "mute": "#8E7D6F",
+        "hover": "#C2997D"
+      },
+      "fonts": {
+        "display": "Playfair Display",
+        "sans": "Inter"
+      }
+    }
+  },
+  "nav": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Projects",
+      "href": "/projects"
+    },
+    {
+      "label": "Services",
+      "href": "/services"
+    },
+    {
+      "label": "Pulse",
+      "href": "/#pulse"
+    },
+    {
+      "label": "FAQ",
+      "href": "/faq"
+    },
+    {
+      "label": "Links",
+      "href": "/links"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact"
+    }
+  ],
+  "footer": {
+    "columns": [
+      {
+        "title": "Studio",
+        "links": [
+          {
+            "label": "About D2V",
+            "href": "/about"
+          },
+          {
+            "label": "Terms",
+            "href": "/terms"
+          }
+        ]
+      },
+      {
+        "title": "Expertise",
+        "links": [
+          {
+            "label": "Architecture",
+            "href": "/services#architecture"
+          },
+          {
+            "label": "Interiors",
+            "href": "/services#interiors"
+          },
+          {
+            "label": "Turnkey",
+            "href": "/services#turnkey"
+          },
+          {
+            "label": "Approvals",
+            "href": "/services#approvals"
+          }
+        ]
+      },
+      {
+        "title": "Contact",
+        "links": [
+          {
+            "label": "WhatsApp",
+            "href": "https://api.whatsapp.com/send/?phone=917200966816"
+          },
+          {
+            "label": "Call: +91 7200966816",
+            "href": "tel:+917200966816"
+          },
+          {
+            "label": "Call: +91 8122811427",
+            "href": "tel:+918122811427"
+          },
+          {
+            "label": "Email",
+            "href": "mailto:hello@d2varchitects.com"
+          },
+          {
+            "label": "Google Map",
+            "href": "https://maps.google.com/?q=D2V+Architects+Panaiyur"
+          }
+        ]
+      }
+    ],
+    "addresses": [
+      {
+        "label": "Studio",
+        "text": "No. 97, ECR Main Road, Panaiyur, Chennai — 600 119"
+      },
+      {
+        "label": "Registered",
+        "text": "No.357, Adhi Parasakthi Nagar, Pondur, Kancheepuram — 602105"
+      }
+    ],
+    "disclaimer": "© 2025 D2V Architectural Consultancy & Interiors LLP. All rights reserved."
+  },
+  "integrations": {
+    "blog_redirect": "https://ar-suganth.blogspot.com/",
+    "instagram": {
+      "handle": "d2varchitects"
+    },
+    "gbp": "https://share.google/bgBaLEZOC2HYxPQru"
+  },
+  "pages": {
+    "home": {
+      "title": "D2V Architects & Interiors — Chennai ECR/OMR Specialists",
+      "meta_description": "Premium architecture & turnkey interiors in Chennai’s ECR/OMR corridor. Functional elegance, BOQ transparency, and on-time delivery for villas, apartments, and offices.",
+      "hero": {
+        "h1": "Functional elegance, built on detail.",
+        "sub": "Architect-led design & turnkey interiors across ECR/OMR, Chennai.",
+        "cta_primary": {
+          "label": "Get a 15-min Consult",
+          "href": "/contact"
+        },
+        "cta_secondary": {
+          "label": "Explore Projects",
+          "href": "/projects"
+        }
+      },
+      "tabs": [
+        {
+          "id": "projects",
+          "label": "Projects",
+          "href": "/projects"
+        },
+        {
+          "id": "pulse",
+          "label": "Pulse",
+          "href": "#pulse"
+        },
+        {
+          "id": "blog",
+          "label": "Blog",
+          "href": "/blog"
+        }
+      ],
+      "sections": [
+        {
+          "id": "services",
+          "h2": "What we do",
+          "cards": [
+            {
+              "title": "Architecture",
+              "desc": "Climate-aware planning & elegant facades.",
+              "href": "/services#architecture"
+            },
+            {
+              "title": "Interiors",
+              "desc": "Warm minimal to soft industrial — finishes that last.",
+              "href": "/services#interiors"
+            },
+            {
+              "title": "Turnkey",
+              "desc": "One team accountable from BOQ to handover.",
+              "href": "/services#turnkey"
+            },
+            {
+              "title": "Approvals",
+              "desc": "CMDA/DTCP drawings & coordination.",
+              "href": "/services#approvals"
+            }
+          ]
+        },
+        {
+          "id": "featured",
+          "h2": "Selected work",
+          "items": [
+            {
+              "title": "ECR Villa — Calm Concrete + Teak",
+              "category": "villa",
+              "thumb": "/images/sample-villa-1.jpg"
+            },
+            {
+              "title": "Navalur Apartment — Warm Minimal",
+              "category": "apartment",
+              "thumb": "/images/sample-apartment-1.jpg"
+            },
+            {
+              "title": "Founder Office — Soft Industrial",
+              "category": "office",
+              "thumb": "/images/sample-office-1.jpg"
+            }
+          ]
+        },
+        {
+          "id": "faq_teaser",
+          "h2": "Quick FAQs",
+          "faqs": [
+            {
+              "q": "How do you price interiors?",
+              "a": "A transparent BOQ with materials, brands, and timeline — no surprises."
+            },
+            {
+              "q": "Do you work outside Chennai?",
+              "a": "Primarily ECR/OMR; we consider select TN/BLR projects with feasibility."
+            },
+            {
+              "q": "Typical timeline?",
+              "a": "Design 2–6 weeks; execution 8–16 weeks depending on scope."
+            }
+          ]
+        }
+      ]
+    },
+    "about": {
+      "title": "About D2V — Architect-led design studio in Chennai",
+      "meta_description": "We craft functional, elegant spaces with clear budgets and on-time delivery.",
+      "content": [
+        {
+          "h2": "Design with accountability",
+          "p": "Architects who also execute — fewer gaps, tighter budgets, finishes that match renders."
+        },
+        {
+          "h2": "Process that protects you",
+          "p": "Needs, constraints, and budget first. Lock materials and BOQs, then execute with site supervision."
+        }
+      ]
+    },
+    "services": {
+      "title": "Architecture, Interiors & Turnkey — D2V Chennai",
+      "meta_description": "Full-stack architecture & interiors with approvals and execution.",
+      "blocks": [
+        {
+          "id": "architecture",
+          "h2": "Architecture",
+          "p": "Climate-aware plans and buildable detailing."
+        },
+        {
+          "id": "interiors",
+          "h2": "Interiors",
+          "p": "Warm minimal to soft industrial with practical storage and lighting."
+        },
+        {
+          "id": "turnkey",
+          "h2": "Turnkey execution",
+          "p": "Single contract, milestone billing, site QC until handover."
+        },
+        {
+          "id": "approvals",
+          "h2": "Planning & approvals",
+          "p": "CMDA/DTCP drawings and sanction support."
+        }
+      ]
+    },
+    "projects": {
+      "title": "Projects — Villas, Apartments, Offices",
+      "meta_description": "A growing gallery across ECR/OMR Chennai.",
+      "filters": [
+        "villa",
+        "apartment",
+        "office",
+        "kitchen",
+        "wardrobe"
+      ],
+      "items": [
+        {
+          "title": "ECR Villa — Calm Concrete + Teak",
+          "category": "villa",
+          "images": [
+            "/images/sample-villa-1.jpg"
+          ]
+        },
+        {
+          "title": "Navalur Apartment — Warm Minimal",
+          "category": "apartment",
+          "images": [
+            "/images/sample-apartment-1.jpg"
+          ]
+        },
+        {
+          "title": "Founder Office — Soft Industrial",
+          "category": "office",
+          "images": [
+            "/images/sample-office-1.jpg"
+          ]
+        }
+      ]
+    },
+    "faq": {
+      "title": "FAQ — Budgets, Timelines, and Process",
+      "meta_description": "Answers to common questions about the D2V way of working.",
+      "items": [
+        {
+          "q": "Budgets you work with?",
+          "a": "We tailor scope and finish tiers; BOQ aligns to comfort and priorities."
+        },
+        {
+          "q": "Takeover mid-way?",
+          "a": "Yes, with a rectification plan after site audit."
+        },
+        {
+          "q": "3D renders?",
+          "a": "Yes, to finalize materials and details before execution."
+        }
+      ]
+    },
+    "links": {
+      "title": "Quick Links — Replaces Linktree",
+      "meta_description": "All D2V links in one place.",
+      "links": [
+        {
+          "label": "Book a 15-min Consult",
+          "href": "/contact"
+        },
+        {
+          "label": "Google Map (ECR Studio)",
+          "href": "https://maps.google.com/?q=D2V+Architects+Panaiyur"
+        },
+        {
+          "label": "Instagram",
+          "href": "https://www.instagram.com/d2varchitects"
+        },
+        {
+          "label": "LinkedIn",
+          "href": "https://www.linkedin.com/company/d2v-architects"
+        }
+      ]
+    },
+    "contact": {
+      "title": "Contact — Start your brief",
+      "meta_description": "Tell us about your home or office. Expect clarity and speed.",
+      "phones": [
+        {
+          "label": "+91 7200966816",
+          "href": "tel:+917200966816"
+        },
+        {
+          "label": "+91 8122811427",
+          "href": "tel:+918122811427"
+        }
+      ],
+      "whatsapp": "https://api.whatsapp.com/send/?phone=917200966816",
+      "emails": [
+        {
+          "label": "hello@d2varchitects.com",
+          "href": "mailto:hello@d2varchitects.com"
+        }
+      ],
+      "addresses": [
+        {
+          "label": "Studio",
+          "text": "No. 97, ECR Main Road, Panaiyur, Chennai — 600 119"
+        },
+        {
+          "label": "Registered",
+          "text": "No.357, Adhi Parasakthi Nagar, Pondur, Kancheepuram — 602105"
+        }
+      ],
+      "map_embed": "https://maps.google.com/?q=D2V+Architects+Panaiyur",
+      "cta": {
+        "label": "Submit Inquiry",
+        "href": "#"
+      }
+    },
+    "terms": {
+      "title": "Terms & Privacy — D2V",
+      "meta_description": "Basic website terms, cookies, and privacy.",
+      "sections": [
+        {
+          "h2": "Use of website",
+          "p": "Content is informational. Designs remain D2V intellectual property."
+        },
+        {
+          "h2": "Privacy",
+          "p": "We collect what you submit and use it only to respond to your inquiry."
+        },
+        {
+          "h2": "Cookies & analytics",
+          "p": "We use GA4 to improve the site. You can block cookies in your browser."
+        }
+      ]
+    }
+  },
+  "seo": {
+    "keywords": [
+      "architects in Chennai",
+      "interior designers in ECR",
+      "OMR villa interiors",
+      "turnkey interiors Chennai",
+      "modular kitchen Chennai",
+      "office interior Chennai"
+    ]
+  }
+}
